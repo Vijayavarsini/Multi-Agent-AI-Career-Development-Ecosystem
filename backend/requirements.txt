@@ -1,0 +1,41 @@
+# FastAPI and server
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+python-multipart==0.0.9
+
+# Database
+sqlalchemy==2.0.31
+aiosqlite==0.20.0
+
+# Authentication
+bcrypt==4.2.1
+python-jose[cryptography]==3.3.0
+
+# Settings
+pydantic-settings==2.3.4
+pydantic[email]==2.7.4
+email-validator==2.2.0
+
+# LLM / OpenAI
+openai==1.35.7
+
+# LangGraph - agent orchestration
+langgraph==0.2.28
+langchain-core==0.3.15
+
+# Vector DB
+chromadb==0.5.3
+
+# PDF processing
+PyMuPDF==1.24.10
+pdfplumber==0.11.2
+pypdf==4.3.1
+
+# HTTP client
+httpx==0.27.0
+
+# PDF export (optional)
+reportlab==4.2.2
+
+# Utilities
+python-dotenv==1.0.1

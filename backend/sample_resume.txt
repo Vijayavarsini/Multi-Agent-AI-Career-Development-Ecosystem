@@ -1,0 +1,48 @@
+JOHN DOE
+johndoe@email.com | LinkedIn: linkedin.com/in/johndoe | GitHub: github.com/johndoe
+San Francisco, CA | (555) 123-4567
+
+PROFESSIONAL SUMMARY
+Full-Stack Software Engineer with 3 years of experience building scalable web applications.
+Proficient in Python, JavaScript, and cloud technologies. Passionate about AI/ML and building
+developer tools.
+
+TECHNICAL SKILLS
+Languages: Python, JavaScript, TypeScript, SQL, HTML/CSS
+Frameworks: React, FastAPI, Django, Node.js, Express
+Databases: PostgreSQL, MySQL, MongoDB, Redis
+Cloud & DevOps: AWS (EC2, S3, RDS), Docker, Git, CI/CD
+Tools: VS Code, Postman, Jira, Figma
+
+EXPERIENCE
+
+Software Engineer | TechStartup Inc. | Jan 2022 - Present
+- Built RESTful APIs using FastAPI serving 100k+ daily requests
+- Developed React frontend features reducing user drop-off by 25%
+- Migrated legacy Django app to microservices architecture
+- Implemented CI/CD pipelines using GitHub Actions and AWS CodeDeploy
+- Collaborated with cross-functional teams using Agile/Scrum methodology
+
+Junior Developer | WebAgency Co. | Jun 2021 - Dec 2021
+- Created responsive web interfaces using React and TailwindCSS
+- Built backend services with Node.js and Express
+- Optimized PostgreSQL queries improving performance by 40%
+
+EDUCATION
+Bachelor of Science in Computer Science
+State University | 2017 - 2021 | GPA: 3.6/4.0
+
+PROJECTS
+E-Commerce Platform
+- Built full-stack e-commerce site using React, FastAPI, and PostgreSQL
+- Implemented Stripe payment integration and real-time inventory tracking
+- Technologies: React, FastAPI, PostgreSQL, Redis, Docker
+
+Task Management App
+- Developed real-time collaborative task manager with WebSockets
+- Deployed on AWS with auto-scaling and 99.9% uptime
+- Technologies: Node.js, React, Socket.io, MongoDB
+
+CERTIFICATIONS
+- AWS Certified Developer Associate (2023)
+- MongoDB Certified Developer (2022)
